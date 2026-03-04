@@ -1,0 +1,88 @@
+:root {
+    --yotsuba-bg: #ffffee;
+    --yotsuba-red: #800000;
+    --yotsuba-border: #d9bfb7;
+    --yotsuba-header: #af0a0f;
+}
+
+body {
+    background-color: var(--yotsuba-bg);
+    background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png');
+    color: var(--yotsuba-red);
+    font-family: "Trebuchet MS", "Helvetica", sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header, footer {
+    background-color: #f0e0d6;
+    border-bottom: 1px solid var(--yotsuba-border);
+    padding: 10px;
+    text-align: center;
+}
+
+footer { border-top: 1px solid var(--yotsuba-border); margin-top: auto; font-size: 0.8rem; }
+
+.game-card {
+    max-width: 900px;
+    width: 95%;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border: 1px solid var(--yotsuba-border);
+    border-radius: 4px;
+}
+
+.media-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.slot {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border: 1px solid var(--yotsuba-border);
+    background: #f0e0d6;
+    padding: 4px;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.slot:hover { background-color: #eeaa88; }
+
+.slot.wybrany {
+    border: 5px solid var(--yotsuba-red) !important;
+    transform: scale(1.03);
+}
+
+.difficulty-badge {
+    padding: 5px 15px;
+    color: white;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.easy { background: #27ae60; }
+.medium { background: #f39c12; }
+.hard { background: #e74c3c; }
+
+button {
+    background-color: #f0e0d6;
+    color: var(--yotsuba-red);
+    border: 1px solid var(--yotsuba-border);
+    border-right: 3px solid #b7a095;
+    border-bottom: 3px solid #b7a095;
+    padding: 10px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) { background-color: #f8e8db; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.hidden { display: none !important; }
